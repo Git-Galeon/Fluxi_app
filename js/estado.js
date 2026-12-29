@@ -1,4 +1,4 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbzLGGfpNA-0RBfwHnagtXCNhSIPzAeipYxw_BQzOw0R3soqvlYQuwpaW7xOWROYEAoL/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbwp45coW6Ix2LsEN9yFTnb8qMetfKkOd19f7y65iEIa0z_PqVcrsH22dxl8SKWueTwR/exec";
 
 let currentTab = 'dashboard';
 
