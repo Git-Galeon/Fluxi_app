@@ -1,0 +1,10 @@
+const TIEMPO_ESPERA_MS = 20000;
+const DURACION_AVISO_MS = 3500;
+const DURACION_CIERRE_MODAL_MS = 250;
+const DOLAR_RESPALDO = 950;
+const SALDO_CRITICO = 50000;
+const LIMITE_USO_CUPO = 0.65;
+const DIA_CORTE = 20;
+const DIA_PAGO = 5;
+const MESES_GRAFICO = 6;
+const NOMBRES_MESES = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];

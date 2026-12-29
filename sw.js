@@ -1,10 +1,20 @@
-const CACHE_NAME = 'fluxi-cache-v1.10.0';
+const CACHE_NAME = 'fluxi-cache-v1.12.0';
 
 // Archivos locales de la app (subir la versión arriba cada vez que publiques cambios)
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './app.js',
+  './js/config.js',
+  './js/estado.js',
+  './js/sesion.js',
+  './js/api.js',
+  './js/utilidades.js',
+  './js/navegacion.js',
+  './js/cuentas.js',
+  './js/categorias.js',
+  './js/movimientos.js',
+  './js/graficos.js',
+  './js/inicio.js',
   './manifest.json',
   './icon.svg'
 ];
